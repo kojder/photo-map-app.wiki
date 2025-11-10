@@ -161,7 +161,7 @@ skill: angular-frontend
 
 **GitHub Copilot** provides real-time code completion and inline suggestions during development.
 
-**Model:** GPT-4 (OpenAI)
+**Model:** Claude Sonnet 4.5
 **IDE:** VS Code (frontend), IntelliJ IDEA (backend)
 
 ### Configuration
