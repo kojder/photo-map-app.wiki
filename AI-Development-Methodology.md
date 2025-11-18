@@ -397,12 +397,12 @@ Napraw błędy z .sonarqube/CURRENT_ISSUES.md
 
 **Workflow:**
 
-1. **Plan with Claude Code:**
+1. **Plan with Claude Code and Gemini:**
    - Read specs from `.ai/`
    - Break down feature into tasks
    - Update `PROGRESS_TRACKER.md`
 
-2. **Implement with GitHub Copilot:**
+2. **Implement with Claud Code and GitHub Copilot:**
    - Real-time code completion
    - Test scaffolding
    - Inline documentation
